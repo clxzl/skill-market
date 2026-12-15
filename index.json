@@ -1,3 +1,14 @@
 {
-  "skills": []
+  "skills": [
+    {
+      "name": "skill-market-demo",
+      "description": "Skill Manager 技能市场链路测试技能，可安全删除。",
+      "category": "测试",
+      "author": "Huang Fei",
+      "skillMd": "---\nname: skill-market-demo\ndescription: Skill Manager 技能市场链路测试技能，可安全删除。\ncategory: 测试\n---\n\n# Skill Market Demo\n\n这是一个用于验证技能市场发布、合并、索引和安装全链路的最小示例技能，不含任何可执行脚本。\n",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
 }
